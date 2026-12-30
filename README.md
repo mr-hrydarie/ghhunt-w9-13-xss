@@ -570,3 +570,147 @@ mxss139 <!-- <img src=x onerror=window.__mxss_p139=1> --> end
 
 <plaintext><img src=x onerror=window.__mxss_p130=1>
 
+
+## W9-13 batch 2: closing-tag mutation payloads
+
+**Q001** [mutation] xmp title breakout
+
+<xmp><p title="</xmp><img src=x onerror="window.__mxss_q001=1">">
+
+**Q002** [mutation] noembed title breakout
+
+<noembed><p title="</noembed><img src=x onerror="window.__mxss_q002=1">">
+
+**Q003** [mutation] noframes title breakout
+
+<noframes><p title="</noframes><img src=x onerror="window.__mxss_q003=1">">
+
+**Q004** [mutation] textarea title breakout
+
+<textarea><p title="</textarea><img src=x onerror="window.__mxss_q004=1">">
+
+**Q005** [mutation] title title breakout
+
+<title><p title="</title><img src=x onerror="window.__mxss_q005=1">">
+
+**Q006** [mutation] select title breakout
+
+<select><p title="</select><img src=x onerror="window.__mxss_q006=1">">
+
+**Q007** [mutation] table title breakout
+
+<table><p title="</table><img src=x onerror="window.__mxss_q007=1">">
+
+**Q008** [mutation] math title breakout
+
+<math><p title="</math><img src=x onerror="window.__mxss_q008=1">">
+
+**Q009** [mutation] svg title breakout
+
+<svg><p title="</svg><img src=x onerror="window.__mxss_q009=1">">
+
+**Q010** [mutation] template title breakout
+
+<template><p title="</template><img src=x onerror="window.__mxss_q010=1">">
+
+**Q011** [mutation] style title breakout
+
+<style><p title="</style><img src=x onerror="window.__mxss_q011=1">">
+
+**Q012** [mutation] iframe title breakout
+
+<iframe><p title="</iframe><img src=x onerror="window.__mxss_q012=1">">
+
+**Q013** [math] classic 2020 alert
+
+<math><mtext><table><mglyph><style><!--</style><img title="--><img src=1 onerror=alert(1)>">
+
+**Q014** [math] classic form/math alert
+
+<form><math><mtext></form><form><mglyph><style></math><img src onerror=alert(1)>
+
+**Q015** [svg] svg p style a alert
+
+<svg></p><style><a id="</style><img src=x onerror=alert(1)>">
+
+**Q016** [mutation] comment breakout no close
+
+<!--><img src=x onerror="window.__mxss_q016=1">
+
+**Q017** [mutation] comment close prefix
+
+--><img src=x onerror="window.__mxss_q017=1">
+
+**Q018** [mutation] comment bang breakout
+
+<!--!><img src=x onerror="window.__mxss_q018=1">-->
+
+**Q019** [event] img onerror self-closing slash
+
+<img src=x onerror="window.__mxss_q019=1" //>
+
+**Q020** [event] img onerror unclosed tag
+
+<img src=x onerror="window.__mxss_q020=1"
+
+**Q021** [url] a data text html base64
+
+<a href="data:text/html;base64,PHNjcmlwdD53aW5kb3cuX19teHNzX3EyMT0xPC9zY3JpcHQ+">q021</a>
+
+**Q022** [url] a html entity colon javascript
+
+<a href="javascript&#58;window.__mxss_q022=1">q022</a>
+
+**Q023** [url] a amp colon javascript
+
+<a href="javascript&amp;colon;window.__mxss_q023=1">q023</a>
+
+**Q024** [url] a control char entity javascript
+
+<a href="&#14;javascript:window.__mxss_q025=1">q025</a>
+
+**Q025** [event] img entity dot in onerror
+
+<img src=x onerror="window&#46;__mxss_q026=1">
+
+**Q026** [event] paired script after img
+
+<img src=x onerror="window.__mxss_q027=1"><script>window.__mxss_q027b=1</script>
+
+**Q027** [mdctx] task list img onerror
+
+- [ ] <img src=x onerror="window.__mxss_q028=1">
+
+**Q028** [mdctx] GFM alert note img
+
+> [!NOTE]
+> <img src=x onerror="window.__mxss_q029=1">
+
+**Q029** [mdctx] heading img quoted onerror
+
+# mxss030 <img src=x onerror="window.__mxss_q030=1">
+
+**Q030** [mdctx] table cell img quoted
+
+| h |
+|---|
+| q031 <img src=x onerror="window.__mxss_q031=1"> |
+
+**Q031** [mdctx] footnote with img
+
+text[^fn]
+
+[^fn]: <img src=x onerror="window.__mxss_q032=1">
+
+**Q032** [event] details no summary ontoggle quoted
+
+<details ontoggle="window.__mxss_q033=1">q033</details>
+
+**Q033** [svg] svg onload quoted with img
+
+<svg onload="window.__mxss_q034=1"><img src=x onerror="window.__mxss_q035=1"></svg>
+
+**Q034** [event] img onerror case+spaces
+
+<IMG SRC=x ONERROR = "window.__mxss_q036=1">
+
